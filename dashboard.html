@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>S-LANE | Dashboard</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* HEADER */
+
+header{
+    background:#800000;
+    color:white;
+    padding:20px;
+}
+
+.header-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-area img{
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    border:3px solid white;
+    object-fit:cover;
+}
+
+.logo-area h1{
+    font-size:28px;
+}
+
+.logo-area p{
+    font-size:13px;
+}
+
+.logout-btn{
+    text-decoration:none;
+    background:white;
+    color:#800000;
+    padding:10px 20px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.logout-btn:hover{
+    background:#ececec;
+}
+
+/* NAVIGATION */
+
+nav{
+    background:#a00000;
+    padding:15px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    padding:10px 15px;
+    border-radius:8px;
+}
+
+nav a:hover{
+    background:#dc143c;
+}
+
+/* WELCOME */
+
+.welcome{
+    background:white;
+    margin:25px;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 3px 15px rgba(0,0,0,.1);
+}
+
+.welcome h2{
+    color:#800000;
+    margin-bottom:10px;
+}
+
+/* CARDS */
+
+.section{
+    margin:25px;
+}
+
+.section-title{
+    color:#800000;
+    margin-bottom:15px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 3px 15px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#800000;
+    margin-bottom:10px;
+}
+
+.card p{
+    line-height:1.6;
+    color:#555;
+}
+
+.card a{
+    display:inline-block;
+    margin-top:15px;
+    text-decoration:none;
+    background:#800000;
+    color:white;
+    padding:10px 15px;
+    border-radius:8px;
+}
+
+.card a:hover{
+    background:#a00000;
+}
+
+/* MEMORY CARDS */
+
+.memory-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.memory-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 3px 15px rgba(0,0,0,.1);
+}
+
+.memory-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.memory-content{
+    padding:20px;
+}
+
+.memory-content h3{
+    color:#800000;
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#450000;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:40px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="header-container">
+
+<div class="logo-area">
+
+<!-- Replace with your logo -->
+<img src="YOUR-APP-LOGO-HERE" alt="S-LANE Logo">
+
+<div>
+<h1>S-LANE</h1>
+<p>Friendship Dashboard</p>
+</div>
+
+</div>
+
+<a href="index.html" class="logout-btn">Logout</a>
+
+</div>
+
+</header>
+
+<nav>
+
+<ul>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="memories.html">Memories</a></li>
+<li><a href="upload-memory.html">Upload Memory</a></li>
+<li><a href="friends.html">Friends</a></li>
+<li><a href="group-chat.html">Group Chat</a></li>
+<li><a href="messages.html">Messages</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="events.html">Events</a></li>
+<li><a href="notifications.html">Notifications</a></li>
+<li><a href="settings.html">Settings</a></li>
+</ul>
+
+</nav>
+
+<section class="welcome">
+
+<h2>Welcome Back, Friend!</h2>
+
+<p>
+Welcome to your S-LANE dashboard.
+View memories, chat with friends, explore galleries,
+and keep your friendship stronger than ever.
+</p>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Quick Access</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>My Profile</h3>
+<p>View and edit your friendship profile.</p>
+<a href="profile.html">Open Profile</a>
+</div>
+
+<div class="card">
+<h3>Memories</h3>
+<p>View all uploaded memories.</p>
+<a href="memories.html">View Memories</a>
+</div>
+
+<div class="card">
+<h3>Upload Memory</h3>
+<p>Add a new memory to your timeline.</p>
+<a href="upload-memory.html">Upload</a>
+</div>
+
+<div class="card">
+<h3>Group Chat</h3>
+<p>Talk with all S-LANE members.</p>
+<a href="group-chat.html">Open Chat</a>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Recent Memories</h2>
+
+<div class="memory-grid">
+
+<div class="memory-card">
+
+<img src="YOUR-MEMORY-IMAGE-1-HERE" alt="Memory">
+
+<div class="memory-content">
+<h3>Beach Adventure</h3>
+<p>Our unforgettable trip together by the sea.</p>
+</div>
+
+</div>
+
+<div class="memory-card">
+
+<img src="YOUR-MEMORY-IMAGE-2-HERE" alt="Memory">
+
+<div class="memory-content">
+<h3>Friendship Day</h3>
+<p>Celebrating friendship and laughter.</p>
+</div>
+
+</div>
+
+<div class="memory-card">
+
+<img src="YOUR-MEMORY-IMAGE-3-HERE" alt="Memory">
+
+<div class="memory-content">
+<h3>School Reunion</h3>
+<p>Meeting old friends and making new memories.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Upcoming Events</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Friendship Anniversary</h3>
+<p>July 15, 2026</p>
+</div>
+
+<div class="card">
+<h3>Birthday Celebration</h3>
+<p>August 20, 2026</p>
+</div>
+
+<div class="card">
+<h3>S-LANE Reunion</h3>
+<p>December 10, 2026</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Recent Notifications</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>New Memory Uploaded</h3>
+<p>Friend 1 uploaded a new memory.</p>
+</div>
+
+<div class="card">
+<h3>New Friend Joined</h3>
+<p>Friend 2 joined the S-LANE platform.</p>
+</div>
+
+<div class="card">
+<h3>Group Chat Activity</h3>
+<p>There are new messages in your GC.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 S-LANE Friendship Platform
+</p>
+
+<br>
+
+<p>
+<a href="about.html">About</a> |
+<a href="contact.html">Contact</a> |
+<a href="privacy.html">Privacy Policy</a> |
+<a href="terms.html">Terms & Conditions</a>
+</p>
+
+<br>
+
+<p>
+Built using HTML, CSS, Visual Studio Code, GitHub and PWA Technology.
+</p>
+
+</footer>
+
+</body>
+</html>

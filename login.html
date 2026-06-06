@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>S-LANE | Login</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(rgba(128,0,0,.85),rgba(139,0,0,.85)),
+    url('YOUR-BACKGROUND-IMAGE-HERE');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.login-container{
+    width:100%;
+    max-width:450px;
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.logo-section{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.logo-section img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    border:4px solid #800000;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+.logo-section h1{
+    color:#800000;
+    margin-bottom:5px;
+}
+
+.logo-section p{
+    color:#666;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+label{
+    font-weight:600;
+    color:#800000;
+}
+
+input{
+    padding:14px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+}
+
+input:focus{
+    outline:none;
+    border-color:#800000;
+}
+
+.remember{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+}
+
+.remember input{
+    width:auto;
+}
+
+.login-btn{
+    background:#800000;
+    color:white;
+    text-decoration:none;
+    text-align:center;
+    padding:15px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:#a00000;
+}
+
+.links{
+    margin-top:20px;
+    text-align:center;
+}
+
+.links a{
+    text-decoration:none;
+    color:#800000;
+    font-weight:bold;
+}
+
+.links a:hover{
+    text-decoration:underline;
+}
+
+.navigation{
+    margin-top:25px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+}
+
+.navigation a{
+    text-decoration:none;
+    background:#f5f5f5;
+    color:#800000;
+    text-align:center;
+    padding:12px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.navigation a:hover{
+    background:#ececec;
+}
+
+.footer{
+    margin-top:25px;
+    text-align:center;
+    font-size:13px;
+    color:#666;
+}
+
+@media(max-width:500px){
+
+.login-container{
+    padding:25px;
+}
+
+.navigation{
+    grid-template-columns:1fr;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<div class="login-container">
+
+<div class="logo-section">
+
+<!-- Replace with your own logo -->
+<img src="YOUR-APP-LOGO-HERE" alt="S-LANE Logo">
+
+<h1>S-LANE</h1>
+<p>Friendship Platform Login</p>
+
+</div>
+
+<form>
+
+<div>
+<label>Username</label>
+<input type="text" placeholder="Enter Username">
+</div>
+
+<div>
+<label>Password</label>
+<input type="password" placeholder="Enter Password">
+</div>
+
+<div class="remember">
+<input type="checkbox">
+<span>Remember Me</span>
+</div>
+
+<!-- Since no JavaScript/backend is used,
+clicking Login goes to dashboard.html -->
+
+<a href="dashboard.html" class="login-btn">
+Login
+</a>
+
+</form>
+
+<div class="links">
+
+<p>
+Don't have an account?
+<a href="register.html">Create Account</a>
+</p>
+
+<br>
+
+<p>
+<a href="index.html">Return Home</a>
+</p>
+
+</div>
+
+<div class="navigation">
+
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms & Conditions</a>
+
+</div>
+
+<div class="footer">
+
+<p>
+© 2026 S-LANE Friendship Platform
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>

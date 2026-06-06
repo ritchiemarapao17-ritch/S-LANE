@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>S-LANE | Friendship Platform</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+header{
+    background:#800000;
+    color:white;
+    padding:20px;
+}
+
+.logo-container{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    border:3px solid white;
+    object-fit:cover;
+}
+
+.logo-placeholder{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    border:3px solid white;
+}
+
+.logo-text h1{
+    font-size:32px;
+}
+
+.logo-text p{
+    font-size:14px;
+}
+
+nav{
+    margin-top:20px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    background:#a00000;
+    padding:10px 15px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#dc143c;
+}
+
+.hero{
+    background:linear-gradient(rgba(128,0,0,.85),rgba(139,0,0,.85)),
+    url('YOUR-HERO-IMAGE-HERE');
+    background-size:cover;
+    background-position:center;
+    min-height:500px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:40px;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero-content h2{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+    line-height:1.8;
+}
+
+.button-group{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    text-decoration:none;
+    padding:15px 30px;
+    background:white;
+    color:#800000;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#eeeeee;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#800000;
+    font-size:36px;
+}
+
+.about-preview{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    align-items:center;
+}
+
+.about-image{
+    width:100%;
+    border-radius:15px;
+}
+
+.about-text p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.feature-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 3px 15px rgba(0,0,0,.1);
+}
+
+.feature-card h3{
+    color:#800000;
+    margin-bottom:15px;
+}
+
+.feature-card p{
+    line-height:1.6;
+}
+
+.quotes{
+    background:white;
+}
+
+.quote-box{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    font-size:24px;
+    line-height:1.8;
+    color:#800000;
+}
+
+.preview-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.preview-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 3px 15px rgba(0,0,0,.1);
+}
+
+.preview-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.preview-content{
+    padding:20px;
+}
+
+.preview-content h3{
+    color:#800000;
+    margin-bottom:10px;
+}
+
+.cta{
+    background:#800000;
+    color:white;
+    text-align:center;
+}
+
+.cta h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.cta p{
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+footer{
+    background:#450000;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.footer-links{
+    margin-top:15px;
+}
+
+.footer-links a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+}
+
+.footer-links a:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:768px){
+
+.about-preview{
+    grid-template-columns:1fr;
+}
+
+.hero-content h2{
+    font-size:38px;
+}
+
+.section-title{
+    font-size:30px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo-container">
+
+<!-- Replace image URL below -->
+<img src="YOUR-APP-LOGO-HERE" alt="S-LANE Logo" class="logo">
+
+<div class="logo-text">
+<h1>S-LANE</h1>
+<p>Friendship Platform</p>
+</div>
+
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="file:///C:/S-LANE/register.html">Register</a></li>
+<li><a href="file:///C:/S-LANE/login.html">Login</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="download-app.html">Download App</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h2>Welcome to S-LANE</h2>
+
+<p>
+A friendship platform where memories last forever,
+connections stay strong, and every moment becomes
+a treasured story.
+</p>
+
+<div class="button-group">
+<a href="register.html" class="btn">Create Account</a>
+<a href="login.html" class="btn">Login</a>
+<a href="about.html" class="btn">Learn More</a>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">About S-LANE</h2>
+
+<div class="about-preview">
+
+<div>
+
+<!-- Replace image URL -->
+<img src="YOUR-FRIENDSHIP-IMAGE-HERE"
+alt="Friendship"
+class="about-image">
+
+</div>
+
+<div class="about-text">
+
+<p>
+S-LANE is a digital friendship space designed to help
+friends stay connected, share memories, create events,
+communicate through group chats, and build a timeline
+of unforgettable experiences together.
+</p>
+
+<br>
+
+<p>
+Whether you are classmates, childhood friends, gaming
+buddies, or lifelong companions, S-LANE gives your
+friendship a permanent online home.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Platform Features</h2>
+
+<div class="features">
+
+<div class="feature-card">
+<h3>Secure Accounts</h3>
+<p>Create your own account and manage your friendship profile.</p>
+</div>
+
+<div class="feature-card">
+<h3>Memory Timeline</h3>
+<p>Upload and preserve memories shared with friends.</p>
+</div>
+
+<div class="feature-card">
+<h3>Group Chat</h3>
+<p>Stay connected through your dedicated S-LANE group chat.</p>
+</div>
+
+<div class="feature-card">
+<h3>Photo Gallery</h3>
+<p>Store and showcase your favorite friendship moments.</p>
+</div>
+
+<div class="feature-card">
+<h3>Events</h3>
+<p>Plan reunions, celebrations, and friendship anniversaries.</p>
+</div>
+
+<div class="feature-card">
+<h3>PWA Ready</h3>
+<p>Install S-LANE on Android, iPhone, Windows, and Mac.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="quotes">
+
+<h2 class="section-title">Friendship Quote</h2>
+
+<div class="quote-box">
+
+"True friendship isn't about being inseparable.
+It's about being separated and nothing changes."
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">App Preview</h2>
+
+<div class="preview-grid">
+
+<div class="preview-card">
+
+<img src="YOUR-DASHBOARD-PREVIEW-HERE">
+
+<div class="preview-content">
+<h3>Dashboard</h3>
+<p>View memories, friends, notifications, and updates.</p>
+</div>
+
+</div>
+
+<div class="preview-card">
+
+<img src="YOUR-MEMORIES-PREVIEW-HERE">
+
+<div class="preview-content">
+<h3>Memories</h3>
+<p>Relive your best friendship moments together.</p>
+</div>
+
+</div>
+
+<div class="preview-card">
+
+<img src="YOUR-CHAT-PREVIEW-HERE">
+
+<div class="preview-content">
+<h3>Group Chat</h3>
+<p>Stay connected through your private friendship group.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Join S-LANE Today</h2>
+
+<p>
+Create your account and start preserving memories,
+sharing moments, and strengthening friendships.
+</p>
+
+<div class="button-group">
+<a href="register.html" class="btn">Register Now</a>
+<a href="download-app.html" class="btn">Download App</a>
+</div>
+
+</section>
+
+<footer>
+
+<h3>S-LANE Friendship Platform</h3>
+
+<p>
+Building stronger friendships through memories,
+communication, and connection.
+</p>
+
+<div class="footer-links">
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms & Conditions</a>
+</div>
+
+<br>
+
+<p>
+© 2026 S-LANE Friendship Platform<br>
+Built using HTML, CSS, Visual Studio Code, GitHub and PWA Technology.
+</p>
+
+</footer>
+
+</body>
+</html>

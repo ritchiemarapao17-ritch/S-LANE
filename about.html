@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>S-LANE | About Us</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+/* HEADER */
+
+header{
+    background:#800000;
+    color:white;
+    padding:20px;
+}
+
+.header-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-area img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    border:3px solid white;
+    object-fit:cover;
+}
+
+.home-btn{
+    text-decoration:none;
+    background:white;
+    color:#800000;
+    padding:12px 20px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.home-btn:hover{
+    background:#ececec;
+}
+
+/* NAVIGATION */
+
+nav{
+    background:#a00000;
+    padding:15px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    padding:10px 15px;
+    border-radius:8px;
+}
+
+nav a:hover{
+    background:#dc143c;
+}
+
+/* HERO */
+
+.hero{
+    background:linear-gradient(rgba(128,0,0,.85),rgba(139,0,0,.85)),
+    url('YOUR-ABOUT-BANNER-IMAGE-HERE');
+    background-size:cover;
+    background-position:center;
+    min-height:350px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:30px;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    max-width:800px;
+    margin:auto;
+}
+
+/* CONTENT */
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.section{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    margin-bottom:30px;
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+}
+
+.section h2{
+    color:#800000;
+    margin-bottom:15px;
+}
+
+.section p{
+    line-height:1.8;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:#800000;
+    margin-bottom:10px;
+}
+
+.card p{
+    line-height:1.7;
+}
+
+/* TEAM */
+
+.team-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.member{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+}
+
+.member img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.member-content{
+    padding:20px;
+}
+
+.member-content h3{
+    color:#800000;
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#450000;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:36px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="header-container">
+
+<div class="logo-area">
+
+<!-- Replace with your own logo -->
+<img src="YOUR-APP-LOGO-HERE" alt="S-LANE Logo">
+
+<div>
+<h2>S-LANE</h2>
+<p>Friendship Platform</p>
+</div>
+
+</div>
+
+<a href="index.html" class="home-btn">Home</a>
+
+</div>
+
+</header>
+
+<nav>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="login.html">Login</a></li>
+<li><a href="register.html">Register</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>About S-LANE</h1>
+
+<p>
+A friendship platform created to preserve memories,
+strengthen bonds, and celebrate lifelong friendships.
+</p>
+
+</div>
+
+</section>
+
+<div class="container">
+
+<div class="section">
+
+<h2>Our Story</h2>
+
+<p>
+S-LANE was created as a dedicated space where friends can
+connect, communicate, share memories, and build a digital
+home for their friendship journey. Every photo, memory,
+event, and conversation becomes part of a shared story
+that can be revisited for years to come.
+</p>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Our Mission</h3>
+<p>
+To help friends stay connected and preserve meaningful
+moments through a secure and engaging online platform.
+</p>
+</div>
+
+<div class="card">
+<h3>Our Vision</h3>
+<p>
+To become a lasting digital timeline where friendships
+can grow, evolve, and remain strong regardless of distance.
+</p>
+</div>
+
+<div class="card">
+<h3>Our Values</h3>
+<p>
+Trust, loyalty, respect, communication, and creating
+lasting memories together.
+</p>
+</div>
+
+</div>
+
+<br><br>
+
+<div class="section">
+
+<h2>What You Can Do on S-LANE</h2>
+
+<p>
+• Create your own profile<br>
+• Share friendship memories<br>
+• Upload photos and moments<br>
+• Join group conversations<br>
+• Connect with friends<br>
+• Organize friendship events<br>
+• Build a personal memory timeline<br>
+• Access the platform from multiple devices
+</p>
+
+</div>
+
+<h2 style="text-align:center;color:#800000;margin-bottom:20px;">
+Meet The Team
+</h2>
+
+<div class="team-grid">
+
+<div class="member">
+
+<!-- Replace image -->
+<img src="TEAM-MEMBER-IMAGE-1-HERE" alt="Member">
+
+<div class="member-content">
+<h3>Founder</h3>
+<p>Your Name Here</p>
+</div>
+
+</div>
+
+<div class="member">
+
+<img src="TEAM-MEMBER-IMAGE-2-HERE" alt="Member">
+
+<div class="member-content">
+<h3>Co-Founder</h3>
+<p>Friend Name Here</p>
+</div>
+
+</div>
+
+<div class="member">
+
+<img src="TEAM-MEMBER-IMAGE-3-HERE" alt="Member">
+
+<div class="member-content">
+<h3>Community Member</h3>
+<p>Friend Name Here</p>
+</div>
+
+</div>
+
+</div>
+
+<br><br>
+
+<div class="section">
+
+<h2>Friendship Quote</h2>
+
+<p>
+"Friendship is not about who you've known the longest.
+It's about who walked into your life and stayed."
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+© 2026 S-LANE Friendship Platform
+</p>
+
+<br>
+
+<p>
+<a href="privacy.html">Privacy Policy</a> |
+<a href="terms.html">Terms & Conditions</a> |
+<a href="contact.html">Contact</a>
+</p>
+
+<br>
+
+<p>
+Built using HTML, CSS, Visual Studio Code, GitHub and PWA Technology.
+</p>
+
+</footer>
+
+</body>
+</html>
